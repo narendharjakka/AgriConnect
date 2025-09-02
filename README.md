@@ -2,6 +2,8 @@
 
 **AgriConnect** is a full-stack web application that connects **farmers** with **buyers** to facilitate transparent and location-based crop trade. It includes real-time map interactions, buyer requests, and clean UI interfaces tailored for each user type.
 
+https://agriconnect-vbh4.onrender.com
+
 ## 🚀 Features
 
 - 👩‍🌾 Separate Dashboards for Farmers & Buyers  
@@ -28,7 +30,7 @@
 ## 🧑‍💻 Getting Started
 
 ### 1. **Clone the repo**:
-**git clone https://github.com/BaadeVamshi/Crop_Connect.git
+**git clone https://github.com/narendharjakka/Crop_Connect.git
 cd cropconnect
 
 ### **2. Install dependencies:**
@@ -78,4 +80,5 @@ cropconnect/
 ├── .env                 # Environment variables (not committed)
 ├── server.js            # Main server entry point
 └── README.md            # Project documentation**
+
 
