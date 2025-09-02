@@ -1,9 +1,6 @@
-# 🌾 CropConnect - Farmer-to-Buyer Crop Trading Platform
+# 🌾 AgriConnect - Farmer-to-Buyer Crop Trading Platform
 
-**CropConnect** is a full-stack web application that connects **farmers** with **buyers** to facilitate transparent and location-based crop trade. It includes real-time map interactions, buyer requests, and clean UI interfaces tailored for each user type.
-
---> https://crop-connect-t0qz.onrender.com/
----
+**AgriConnect** is a full-stack web application that connects **farmers** with **buyers** to facilitate transparent and location-based crop trade. It includes real-time map interactions, buyer requests, and clean UI interfaces tailored for each user type.
 
 ## 🚀 Features
 
